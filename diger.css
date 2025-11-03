@@ -1,0 +1,20 @@
+.baslik{
+    position: absolute;
+    top: 4vh;
+    left: 3vh;
+    margin: 0;
+    font-size: 3rem;
+    font-weight: bold;
+    color: black;
+    text-transform:;
+    letter-spacing: 0;
+    text-decoration: none;
+}
+.footer{
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color:black;
+    font-size: 1em;
+}
